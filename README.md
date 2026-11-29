@@ -4,8 +4,8 @@
 ### I need to get ready 
 #### to bed cause 
 ##### tomorrow
-###### you must 
-## * be ready by 5am so...yeah*
+######### you must 
+##  be ready by 5am so...yeah
 - hmmmmmmm
  mmm
  mm
